@@ -1,6 +1,0 @@
-INFO:     Started server process [15512]
-INFO:     Waiting for application startup.
-INFO:     Application startup complete.
-INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-2026-10-13 12:39:55,837 httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 504 Gateway Timeout"
-2026-10-13 12:39:56,558 httpx HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"

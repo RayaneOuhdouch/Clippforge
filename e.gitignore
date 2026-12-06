@@ -1,9 +1,0 @@
-.env
-.venv/
-node_modules/
-__pycache__/
-*.mp4
-*.mov
-*.mkv
-exports/
-clips/

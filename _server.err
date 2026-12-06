@@ -1,7 +1,0 @@
-INFO:     Started server process [21056]
-INFO:     Waiting for application startup.
-INFO:     Application startup complete.
-INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
-2026-10-13 11:32:49,804 clipforge.acquisition Executing yt-dlp acquisition for video ZLYDxyDfRwE (timeout=900s)
-2026-10-13 11:35:42,830 clipforge.acquisition yt-dlp acquisition for video ZLYDxyDfRwE finished (exit 0) in 173.0s
-2026-10-13 11:35:42,936 clipforge Acquisition 78b6b2050261 completed: ZLYDxyDfRwE.mp4
