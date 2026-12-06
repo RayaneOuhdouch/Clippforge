@@ -1,0 +1,20 @@
+status: 'source_ready'
+progress: 92
+progress_pct: 92
+stage: 'Source video attached. Generating highlight clips…'
+video_id: None
+match_stats: {'exact': 0, 'fuzzy': 0, 'fallback': 0}
+post_stats: {'input': 0, 'dropped_short': 0, 'dropped_past_end': 0, 'dropped_overlap': 0, 'dropped_duplicate': 0, 'dropped_coverage': 0, 'candidate_cap': 20, 'coverage_cap': 0.6, 'output': 0}
+error_message: None
+error_code: None
+transcript_provider: ''
+cached: True
+
+len(raw_candidates) = 0
+len(candidates)     = 0
+result.candidates   = 0
+
+--- raw_candidates (first 5) ---
+
+--- result keys --- ['video_id', 'url', 'video_title', 'duration_seconds', 'mode', 'model_used', 'candidates', 'notes']
+result.notes: ['Scores are heuristic estimates of edit potential, not predictions of virality.', 'Candidate cap for this duration: 20; coverage cap: 60%.']

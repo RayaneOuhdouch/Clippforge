@@ -1,0 +1,425 @@
+
+> clipforge-frontend@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1704[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m03:56:53[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m03:57:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m03:57:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m04:00:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx, /src/index.css[22m
+[2m04:00:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx, /src/index.css[22m
+[2m04:01:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:03:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:05:13[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:06:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:10:22[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m04:12:42[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:15:27[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:16:24[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m05:30:31[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m05:31:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx, /src/index.css[22m
+[2m05:31:05[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx[22m Could not Fast Refresh ("requestPreview" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m05:31:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx[22m
+[2m05:31:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx, /src/index.css[22m
+[2m05:31:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx, /src/index.css[22m
+[2m05:32:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx, /src/index.css[22m
+[2m05:32:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m05:32:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m05:33:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m05:49:37[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m06:15:31[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+[2m06:15:31[22m [36m[1m[vite][22m[39m [32mvite.config.ts changed, restarting server...[39m
+Re-optimizing dependencies because vite config has changed
+[2m06:15:31[22m [36m[1m[vite][22m[39m server restarted.
+[2m08:15:58[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m08:16:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:16:01[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:16:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx, /src/index.css[22m
+[2m08:17:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m08:17:08[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:17:08[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:17:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m08:17:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:17:38[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m08:17:39[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:17:54[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\CandidateCard.tsx, /src/index.css[22m
+[2m08:18:09[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m08:18:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx, /src/index.css[22m
+[2m08:18:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx, /src/index.css[22m
+[2m08:18:11[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx[22m Could not Fast Refresh ("requestPreview" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m08:18:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx[22m
+[2m08:18:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:14[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m08:18:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:42[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:42[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:54[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:54[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:55[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:18:56[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:26:58[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m08:27:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m08:27:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m08:28:23[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m08:31:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:19[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:20[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:21[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:24[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:31:29[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m08:52:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx, /src/index.css[22m
+[2m08:52:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx, /src/index.css[22m
+[2m08:52:07[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (175:8)
+
+[0m [90m 173 |[31m           )}
+ [90m 174 |[31m         [33m<[31m[33m/[31m[33m>[31m
+[31m[1m>[22m[31m[90m 175 |[31m         [33m<[31m[33mdiv[31m className[33m=[31m[32m"rounded-lg border border-dashed border-amber-500/40 bg-amber-500/5 p-6 text-center text-sm text-zinc-300 flex flex-col items-center gap-2"[31m[33m>[31m
+ [90m     |[31m         [31m[1m^[22m[31m
+ [90m 176 |[31m           [33m<[31m[33mp[31m className[33m=[31m[32m"font-medium text-amber-200"[31m[33m>[31m
+ [90m 177 |[31m             [33mSource[31m video file required to preview and [36mexport[31m clips
+ [90m 178 |[31m           [33m<[31m[33m/[31m[33mp[31m[33m>[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/rayan/Desktop/trim/frontend/src/components/VideoPlayer.tsx[39m:175:8
+[33m  173|            )}
+  174|          </>
+  175|          <div className="rounded-lg border border-dashed border-amber-500/40 bg-amber-500/5 p-6 text-center text-sm text-zinc-300 flex flex-col items-center gap-2">
+     |          ^
+  176|            <p className="font-medium text-amber-200">
+  177|              Source video file required to preview and export clips[39m
+      at constructor (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:6622:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4760:18)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4767:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4777:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11107:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11092:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11072:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9860:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10925:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10930:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10907:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10857:21)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9798:39
+      at TypeScriptParserMixin.tryParse (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:6930:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9798:18)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12460:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12527:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11706:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11362:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4782:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11107:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11092:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11072:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9860:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10925:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10930:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10907:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10857:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9809:20)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12460:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:17)
+      at TypeScriptParserMixin.parseConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10917:30)
+      at TypeScriptParserMixin.parseConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9626:18)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10911:17)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10857:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9809:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10810:23)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10806:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12460:12)
+      at TypeScriptParserMixin.parseExpression (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10806:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4650:31)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4729:36)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4767:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4777:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11107:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11092:21)
+[2m08:52:07[22m [31m[1m[vite][22m[39m [31mInternal server error: C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (175:8)
+
+[0m [90m 173 |[31m           )}
+ [90m 174 |[31m         [33m<[31m[33m/[31m[33m>[31m
+[31m[1m>[22m[31m[90m 175 |[31m         [33m<[31m[33mdiv[31m className[33m=[31m[32m"rounded-lg border border-dashed border-amber-500/40 bg-amber-500/5 p-6 text-center text-sm text-zinc-300 flex flex-col items-center gap-2"[31m[33m>[31m
+ [90m     |[31m         [31m[1m^[22m[31m
+ [90m 176 |[31m           [33m<[31m[33mp[31m className[33m=[31m[32m"font-medium text-amber-200"[31m[33m>[31m
+ [90m 177 |[31m             [33mSource[31m video file required to preview and [36mexport[31m clips
+ [90m 178 |[31m           [33m<[31m[33m/[31m[33mp[31m[33m>[31m[0m[39m
+  Plugin: [35mvite:react-babel[39m
+  File: [36mC:/Users/rayan/Desktop/trim/frontend/src/components/VideoPlayer.tsx[39m:175:8
+[33m  173|            )}
+  174|          </>
+  175|          <div className="rounded-lg border border-dashed border-amber-500/40 bg-amber-500/5 p-6 text-center text-sm text-zinc-300 flex flex-col items-center gap-2">
+     |          ^
+  176|            <p className="font-medium text-amber-200">
+  177|              Source video file required to preview and export clips[39m
+      at constructor (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:369:19)
+      at TypeScriptParserMixin.raise (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:6622:19)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4760:18)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4767:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4777:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11107:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11092:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11072:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9860:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10925:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10930:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10907:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10857:21)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9798:39
+      at TypeScriptParserMixin.tryParse (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:6930:20)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9798:18)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12460:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12527:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11706:28)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11362:23)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4782:20)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11107:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11092:21)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11072:23)
+      at TypeScriptParserMixin.parseMaybeUnary (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9860:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10925:61)
+      at TypeScriptParserMixin.parseExprOps (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10930:23)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10907:23)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10857:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9809:20)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12460:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10826:17)
+      at TypeScriptParserMixin.parseConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10917:30)
+      at TypeScriptParserMixin.parseConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9626:18)
+      at TypeScriptParserMixin.parseMaybeConditional (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10911:17)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10857:21)
+      at TypeScriptParserMixin.parseMaybeAssign (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:9809:20)
+      at TypeScriptParserMixin.parseExpressionBase (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10810:23)
+      at C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10806:39
+      at TypeScriptParserMixin.allowInAnd (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:12460:12)
+      at TypeScriptParserMixin.parseExpression (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:10806:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4650:31)
+      at TypeScriptParserMixin.jsxParseElementAt (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4729:36)
+      at TypeScriptParserMixin.jsxParseElement (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4767:17)
+      at TypeScriptParserMixin.parseExprAtom (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:4777:19)
+      at TypeScriptParserMixin.parseExprSubscripts (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11107:23)
+      at TypeScriptParserMixin.parseUpdate (C:\Users\rayan\Desktop\trim\frontend\node_modules\@babel\parser\lib\index.js:11092:21)
+[2m08:56:06[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m08:56:15[22m [31m[1m[vite][22m[39m Pre-transform error: C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (175:8)
+
+[0m [90m 173 |[39m           )}
+ [90m 174 |[39m         [33m<[39m[33m/[39m[33m>[39m
+[31m[1m>[22m[39m[90m 175 |[39m         [33m<[39m[33mdiv[39m className[33m=[39m[32m"rounded-lg border border-dashed border-amber-500/40 bg-amber-500/5 p-6 text-center text-sm text-zinc-300 flex flex-col items-center gap-2"[39m[33m>[39m
+ [90m     |[39m         [31m[1m^[22m[39m
+ [90m 176 |[39m           [33m<[39m[33mp[39m className[33m=[39m[32m"font-medium text-amber-200"[39m[33m>[39m
+ [90m 177 |[39m             [33mSource[39m video file required to preview and [36mexport[39m clips
+ [90m 178 |[39m           [33m<[39m[33m/[39m[33mp[39m[33m>[39m[0m
+[2m08:56:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\VideoPlayer.tsx, /src/index.css[22m
+[2m08:57:17[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m09:04:20[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m09:05:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m09:05:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m09:06:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m09:06:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m09:07:32[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m09:17:39[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/jobs/f7d9611cfff6[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m09:17:52[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m09:17:52[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m09:17:56[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m09:17:56[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m09:58:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m09:59:04[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m09:59:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:00:36[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m10:00:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:01:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m10:09:56[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m10:12:58[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m10:36:42[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/jobs/afcf8c57b81c[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20)
+[2m10:36:58[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m10:36:58[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m10:37:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m10:37:12[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m10:37:14[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m10:37:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m04:43:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m04:44:35[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types.ts[22m
+[2m04:45:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:46:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:46:54[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m04:47:42[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m04:48:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m04:48:47[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m05:16:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m05:16:06[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m05:49:17[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m05:49:18[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m05:49:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/analyze[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m05:49:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/analyze[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m06:17:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m07:05:19[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m07:05:20[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/index.css, /src/App.tsx, /@fs/C:\Users\rayan\Desktop\trim\frontend\src\components\ExportPanel.tsx[22m
+[2m07:05:27[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:05:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m07:05:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m07:05:55[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:06:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/index.css[22m
+[2m07:06:10[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:06:37[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m07:06:39[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:06:39[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:06:43[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m07:07:00[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mtsconfig.tsbuildinfo[22m
+[2m07:24:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:24:26[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:24:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:24:28[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:24:38[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:24:38[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:29:40[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/jobs/a965a3e8f0e9[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:30:04[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:30:04[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:30:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:30:15[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:30:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)
+[2m07:30:23[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/config[39m
+Error: connect ECONNREFUSED 127.0.0.1:8000
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16)

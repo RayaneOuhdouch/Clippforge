@@ -1,0 +1,6 @@
+# Optional local-analysis pipeline (free, locally installed tools only)
+-r requirements.txt
+scenedetect>=0.6.5
+faster-whisper>=1.1.0
+# Ollama runs as a separate local server (https://ollama.com):
+#   ollama pull qwen2.5vl:3b
